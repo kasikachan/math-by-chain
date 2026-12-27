@@ -1,0 +1,68 @@
+/* ทั้งหน้า: พื้นหลังและจัดกล่องไว้กลางจอ */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;   /* กลางแนวนอน */
+  align-items: center;       /* กลางแนวตั้ง */
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  font-family: "Segoe UI", "Leelawadee UI", sans-serif;
+  color: #2d3436;
+}
+
+/* กล่องเครื่องคิดเลข */
+div {
+  background: white;
+  width: 300px;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);  /* เงา */
+  text-align: center;
+}
+
+/* ช่องกรอกตัวเลข */
+input {
+  width: 100%;
+  box-sizing: border-box;    /* ให้ padding ไม่ดันจนล้นกล่อง */
+  padding: 10px;
+  font-size: 18px;
+  border: 2px solid #dfe6e9;
+  border-radius: 8px;
+}
+input:focus {
+  outline: none;
+  border-color: #6c5ce7;     /* สีขอบตอนกำลังพิมพ์ */
+}
+
+/* จัดปุ่ม 4 ปุ่มเป็น 2 คอลัมน์ */
+.CSS_math {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* หน้าตาปุ่ม */
+button {
+  padding: 12px;
+  font-size: 18px;
+  color: white;
+  background: #6c5ce7;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;           /* เมาส์เป็นรูปมือ */
+}
+button:hover {
+  background: #5341d6;       /* สีตอนเอาเมาส์ชี้ */
+}
+button:active {
+  transform: scale(0.95);    /* ยุบลงตอนกด */
+}
+
+/* ตัวเลขคำตอบ */
+#three {
+  display: block;
+  margin-top: 8px;
+  font-size: 32px;
+  color: #6c5ce7;
+  overflow-wrap: anywhere;   /* เลขยาวให้ขึ้นบรรทัดใหม่ */
+}
